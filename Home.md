@@ -1,5 +1,5 @@
 # Investigation of the Project (SQIRO)
-
+# spint1 plan and initial design
 ## 1. Search (搜索)
 - **Content**: Search for existing e-scooter rental systems (e.g., Voi, Lime, TIER).
 - **Findings**: What features do they have? (GPS, QR code unlock, etc.)
