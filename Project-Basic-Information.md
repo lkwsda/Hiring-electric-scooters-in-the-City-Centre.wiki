@@ -1,4 +1,4 @@
-- [Project Overview](Project Basic Information/Project Introduction)
+- [Project Overview]
 
 #2.Team members
 
