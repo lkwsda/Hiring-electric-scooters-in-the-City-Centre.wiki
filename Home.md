@@ -1,6 +1,5 @@
 # Investigation of the Project (SQIRO)
 # spint1 plan and initial design
-Project structure initialized. Database schema created. Java entities (User, Scooter, etc.) implemented and pushed to repository.
 ## 📝 文档状态汇总 (Documentation Status Report)
 *此表作为 Sprint 1 文档验收报告，记录本项目所有核心文档的交付状态。*
 
