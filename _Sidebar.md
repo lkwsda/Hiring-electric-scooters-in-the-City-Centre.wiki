@@ -1,6 +1,6 @@
 # Project Wiki Navigation
 
-- [Home]
+- [Home](Home)
 
 ## Project Basic Information
 - [Project Overview](Project%20Basic%20Information/Project%20Overview)
