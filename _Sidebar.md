@@ -1,23 +1,22 @@
-# Project Wiki Navigation
+# 项目 Wiki 导航
+- [首页](Home)
 
-- [Home](Home)
+## 项目基础信息
+- [项目简介](项目基础信息/项目简介)
+- [团队成员](项目基础信息/团队成员)
+- [技术栈](项目基础信息/技术栈)
 
-## Project Basic Information
-- [Project Overview](Project%20Basic%20Information/Project%20Overview)
-- [Team members](Project%20Basic%20Information/Team%20members)
-- [Technical stack](Project%20Basic%20Information/Technical%20stack)
+## 冲刺管理
+- [冲刺计划](冲刺管理/冲刺计划)
+- [任务分配](冲刺管理/任务分配)
+- [进度跟踪](冲刺管理/进度跟踪)
 
-## Sprint Management
-- [Sprint Plan](Sprint%20Management/Sprint%20Plan)
-- [Task allocation](Sprint%20Management/Task%20allocation)
-- [Progress tracking](Sprint%20Management/Progress%20tracking)
+## 测试文档
+- [测试计划](测试文档/测试计划)
+- [测试环境](测试文档/测试环境)
+- [测试用例](测试文档/测试用例)
+- [测试结果和Bug记录](测试文档/测试结果和Bug记录)
 
-## Test document
-- [Test Plan](Test%20document/Test%20Plan)
-- [Test environment](Test%20document/Test%20environment)
-- [Test case](Test%20document/Test%20case)
-- [Test results and bug records](Test%20document/Test%20results%20and%20bug%20records)
-
-## Meeting Minutes
-- [Weekly meeting](Meeting%20Minutes/Weekly%20meeting)
-- [Temporary meeting](Meeting%20Minutes/Temporary%20meeting)
+## 会议纪要
+- [周会纪要](会议纪要/周会纪要)
+- [临时会议](会议纪要/临时会议)
