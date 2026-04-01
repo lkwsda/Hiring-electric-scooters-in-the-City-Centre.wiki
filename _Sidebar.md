@@ -1,22 +1,23 @@
-# 项目 Wiki 导航
-- [首页](Home)
+# Project Wiki Navigation
 
-## 项目基础信息
-- [项目简介](项目基础信息/项目简介)
-- [团队成员](项目基础信息/团队成员)
-- [技术栈](项目基础信息/技术栈)
+- [[Home]]
 
-## 冲刺管理
-- [冲刺计划](冲刺管理/冲刺计划)
-- [任务分配](冲刺管理/任务分配)
-- [进度跟踪](冲刺管理/进度跟踪)
+## Project Basic Information
+- [[Project Overview]]
+- [[Team members]]
+- [[Technical stack]]
 
-## 测试文档
-- [测试计划](测试文档/测试计划)
-- [测试环境](测试文档/测试环境)
-- [测试用例](测试文档/测试用例)
-- [测试结果和Bug记录](测试文档/测试结果和Bug记录)
+## Sprint Management
+- [[Sprint Plan]]
+- [[Task allocation]]
+- [[Progress tracking]]
 
-## 会议纪要
-- [周会纪要](会议纪要/周会纪要)
-- [临时会议](会议纪要/临时会议)
+## Test document
+- [[Test Plan]]
+- [[Test environment]]
+- [[Test case]]
+- [[Test results and bug records]]
+
+## Meeting Minutes
+- [[Weekly meeting]]
+- [[Temporary meeting]]
