@@ -25,3 +25,12 @@ This project is dedicated to developing an electric scooter rental management ap
 * **Wang (Backend Dev)**: Responsible for Spring Boot environment setup, database design, and core API implementation.
 * **Ma (Frontend Dev)**: Responsible for responsive UI construction, frontend logic implementation, and frontend-backend interface integration.
 * **Yang (Test/QA)**: Responsible for test environment setup, automated test case writing, and defect tracking.
+---
+
+## 🚀 Sprint 2 Core Goals
+The following features are prioritized for delivery during Sprint 2:
+
+1.  **Booking Loop Optimization**: Implement automatic vehicle status updates (F10) and booking extension features (F11).
+2.  **Data Visualization**: Provide administrators with daily/weekly revenue statistical charts (F20, F21).
+3.  **UX Enhancement**: Support saving payment card info (F2), map point display (F18), and simulated email notifications (F7).
+4.  **System Compliance**: Complete responsive layout adaptation (F24) and basic accessibility optimization (F25).
