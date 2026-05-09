@@ -213,10 +213,3 @@ Generated via `mvn test jacoco:report`. Models excluded. 143 tests, 26 classes a
 
 ---
 
-## 7. Improvement Recommendations
-
-1. **Coverage Gaps**: `JwtFilter` (6%) and `UserServiceImpl` (53%) are under-tested — add dedicated tests for the filter chain and registration/login edge cases
-2. **E2E Test Reports**: Currently only API tests generate Markdown reports; E2E should receive equal treatment
-3. **Performance Testing**: Recommend adding JMeter or k6 load tests
-4. **Security Testing**: Recommend adding OWASP ZAP or dependency vulnerability scanning
-5. **Python Test Framework**: Recommend migrating API tests to pytest framework with fixtures and parameterization
