@@ -1,15 +1,15 @@
 # Project Wiki Navigation
 - [Home](Home)
 
-## Project Information
-- [Project Basic Information](Project-Basic-Information)
+## Project Documentation
+- [Requirements Report](Requirements-Report)
+- [Design Report](Design-Report)
+- [Test Report](Test-Report)
 
-## Sprint Management
+## Project Management
+- [Project Basic Information](Project-Basic-Information)
 - [Sprint Management](Sprint-Management)
 - [Initial Design](Initial-Design)
 
-## Test Documentation
-- [Test Documentation](Test-Documentation)
-
-## Meeting Records
+## Records
 - [Meeting Minutes](Meeting-Minutes)
