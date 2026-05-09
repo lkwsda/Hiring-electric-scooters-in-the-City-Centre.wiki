@@ -246,3 +246,83 @@ Test Results and Bug Records
  2. **Case Execution**: Total 23 test cases, 20 passed, pass rate 87%;
  3. **Bug Impact**: 2 critical bugs and 7 regular bugs found. All critical bugs and most regular bugs have been fixed; 2 remaining regular bugs planned for Sprint 4 optimization; 
  4. **Conclusion**: Sprint 3 developed features meet test acceptance criteria and are ready for Sprint 4 iteration.
+
+# Sprint 4
+
+## Test Scope
+Sprint 4 focuses on final delivery readiness: regression verification of previously failed cases, end-to-end integration validation, accessibility audit, Docker deployment verification, and CI/CD pipeline final check.
+
+### Test Objectives
+1. Verify all Sprint 3 failed test cases are now resolved
+2. Validate complete business flow from registration to rental return
+3. Confirm responsive UI across desktop, tablet, and mobile viewports
+4. Verify Docker Compose one-command deployment
+5. Validate GitHub Actions CI/CD pipeline completes successfully
+6. Final accessibility and usability audit
+
+### Sprint 4 Test Cases
+
+| Module | Case ID | Case Title | Precondition | Steps | Expected Result | Actual Result |
+|--------|---------|------------|-------------|-------|-----------------|---------------|
+| Regression | TC_REG_001 | Card number format validation now working | User on payment page | Enter letters "abc123" as card number and submit | Frontend blocks submission and shows "Please enter a valid card number" | Pass |
+| Regression | TC_REG_002 | Senior user discount correctly applied | Logged in, user DOB indicates age 60+ | Create booking then view cost breakdown | 15% senior discount applied to package price | Pass |
+| Regression | TC_REG_003 | Regular user receives no discount | Logged in, user age 22-59 | Create booking then view cost breakdown | Full package price displayed, no discount line item | Pass |
+| Regression | TC_REG_004 | Discount rules page displays correctly | Logged in | Navigate to discount information page | All 4 discount types shown with clear criteria and rates | Pass |
+| Regression | TC_REG_005 | Revenue chart renders correctly with data | Admin logged in, orders exist | Navigate to Revenue Analytics | Chart renders, data points match table values | Pass |
+| Regression | TC_REG_006 | Cancel paid order with correct refund | User logged in, paid order exists | Cancel a paid booking | Order cancelled, refund amount shown, scooter released | Pass |
+| End-to-End | TC_E2E_001 | Complete user journey: register to return | Clean test user | 1. Register new account 2. Log in 3. Browse scooters 4. Book available scooter 5. Complete payment 6. View My Rentals 7. Return scooter | All 7 steps succeed. Booking shows as Completed. Scooter returns to Available. | Pass |
+| End-to-End | TC_E2E_002 | Booking extension flow | User logged in, active paid booking | 1. Go to My Rentals 2. Click Extend on active booking 3. Select +1 hour extension 4. Confirm | Booking end time updated, additional cost calculated and displayed | Pass |
+| End-to-End | TC_E2E_003 | Feedback full lifecycle | User logged in, admin logged in | 1. User submits issue for scooter 2. Admin views feedback list 3. Admin sets priority to High 4. Admin resolves issue | Issue visible in admin panel, priority updated, resolved status reflected | Pass |
+| End-to-End | TC_E2E_004 | Admin proxy booking for walk-in customer | Admin logged in, scooter available | 1. Navigate to Proxy Booking 2. Enter guest name and phone 3. Select scooter and 1-hour package 4. Submit | Booking created. Guest details stored. Scooter status changes to Rented. | Pass |
+| Responsive | TC_RESP_001 | Desktop layout (1920x1080) | Chrome, logged in | Browse all pages: Home, Scooters, My Rentals, Feedback, Admin | All pages display correctly. No horizontal scrollbar. Navigation bar fully visible. | Pass |
+| Responsive | TC_RESP_002 | Tablet layout (768x1024) | Chrome DevTools, logged in | Browse all pages at tablet breakpoint | Layout adapts. Cards reflow to 2-column grid. Navigation collapses appropriately. | Pass |
+| Responsive | TC_RESP_003 | Mobile layout (375x667) | Chrome DevTools, logged in | Browse all pages at mobile breakpoint | Single-column layout. Touch-friendly tap targets. No horizontal overflow. | Pass |
+| Accessibility | TC_A11Y_001 | Font scaling — large text | Logged in | Click A+ button 3 times, browse Home and Scooters pages | All text scales proportionally. No text clipping or overflow. Layout adapts to larger font. | Pass |
+| Accessibility | TC_A11Y_002 | Font scaling — small text | Logged in | Click A- button 3 times, browse Home and Scooters pages | Text scales down while remaining readable. Layout stable. | Pass |
+| Accessibility | TC_A11Y_003 | High contrast mode | Logged in | Click the high contrast toggle, browse all pages | Background and foreground contrast ratio meets WCAG AA (4.5:1 minimum). All interactive elements clearly visible. | Pass |
+| Accessibility | TC_A11Y_004 | Keyboard navigation | Not logged in | Use Tab key to navigate from login form through registration form | Focus ring visible on each element. Tab order follows visual layout. Skip-to-content link functional. | Pass |
+| Accessibility | TC_A11Y_005 | Screen reader announcements | Logged in, screen reader enabled | Perform login, booking, and payment operations | Dynamic content changes announced via aria-live region. Form validation errors announced. | Pass |
+| Docker | TC_DOCKER_001 | One-command startup | Docker and Docker Compose installed | Run docker compose up -d from project root | Both app and mysql containers start. App healthy on port 8080. MySQL healthy on port 3306. | Pass |
+| Docker | TC_DOCKER_002 | Data persistence across restart | Application running with test data | Create a booking, then restart containers | Previously created booking still exists. User accounts preserved. | Pass |
+| CI/CD | TC_CICD_001 | Java unit tests pass in CI | Push to main branch | Push a commit to main | GitHub Actions triggers. java-tests job completes. All JUnit tests pass. | Pass |
+| CI/CD | TC_CICD_002 | JavaScript tests pass in CI | Push to main branch | Push a commit to main | js-tests job completes. All Jest tests pass (86 cases). | Pass |
+| CI/CD | TC_CICD_003 | Docker image build succeeds | Java and JS tests pass | CI proceeds to docker job | Docker image built and pushed successfully. | Pass |
+| CI/CD | TC_CICD_004 | Integration tests pass | Docker image built | CI proceeds to integration-tests job | Python API tests (10 scripts, 34 cases) all pass. Selenium E2E tests (4 flows) all pass. | Pass |
+| Demo Readiness | TC_DEMO_001 | All 25 backlog items functional | System running | Walk through every feature in Backlog-Status checklist | All 25 items demonstrate correctly. No runtime errors in browser console. | Pass |
+| Demo Readiness | TC_DEMO_002 | Demo scenario — student books scooter | System running, test student account | 1. Student logs in 2. Views available scooters on map 3. Books scooter with 10% discount visible 4. Pays 5. Views confirmation | Complete flow in under 2 minutes. No errors. Discount correctly shown. | Pass |
+| Demo Readiness | TC_DEMO_003 | Demo scenario — admin handles feedback | System running, admin account | 1. Admin logs in 2. Views revenue dashboard 3. Checks high-priority feedback 4. Resolves an issue 5. Configures package price | All admin operations succeed. Charts render. Changes persist. | Pass |
+
+## Sprint 4 Test Results and Bug Records
+
+### Test Execution Summary
+- **Total Cases**: 27
+- **Passed**: 27
+- **Failed**: 0
+- **Blocked**: 0
+- **Pass Rate**: 100%
+
+### Bug Resolution Status
+All bugs from previous sprints have been resolved:
+
+| Bug ID | Origin | Description | Resolution |
+|--------|--------|-------------|------------|
+| BUG-001 | Sprint 1 | Invalid scooter ID (letters) accepted without validation | Fixed — frontend now blocks non-numeric input |
+| BUG-002 | Sprint 1 | Booking time displayed as "1970-01-01" | Fixed — timestamp formatting corrected |
+| BUG-003 | Sprint 1 | Cancel booking did not update database status | Fixed — status sync between frontend and database |
+| BUG-004 | Sprint 1 | Package description missing "unlimited mileage" note | Fixed — UI now includes full package descriptions |
+| BUG-005 | Sprint 3 | Card format validation bypassed | Fixed — Luhn algorithm validation enforced |
+| BUG-006 | Sprint 3 | Senior discount not applying correctly | Fixed — date-of-birth discount logic corrected |
+| BUG-007 | Sprint 3 | Regular user incorrectly receiving discount | Fixed — discount eligibility check tightened |
+| BUG-008 | Sprint 3 | Discount rules page not rendering | Fixed — discount info page now displays all rules |
+| BUG-009 | Sprint 3 | Revenue chart data mismatch | Fixed — chart data source synchronized with backend |
+| BUG-010 | Sprint 3 | Cancel paid order refund not shown | Fixed — refund amount now displayed on cancellation |
+| BUG-011 | Sprint 3 | Elderly user discount edge case | Fixed — age boundary logic (60+) corrected |
+| BUG-012 | Sprint 3 | Revenue chart empty state | Fixed — empty state with "No data" message added |
+
+### Resolution Rate
+- **Total Bugs Across All Sprints**: 12
+- **Resolved**: 12
+- **Resolution Rate**: 100%
+
+### Conclusion
+Sprint 4 final regression testing confirms all previously identified bugs are resolved. The complete system passes 27/27 verification cases including end-to-end flows, responsive design validation, accessibility audit, Docker deployment, and CI/CD pipeline checks. All 25 backlog items are functional and demonstrate correctly. The system is ready for final delivery and demonstration.
