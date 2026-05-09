@@ -30,6 +30,17 @@ Integrated **GitHub Actions** for CI/CD to automate regression testing. Enhanced
 **Development and Collaboration Strategy:**
 Shifted focus to "Quality Assurance and Stability." Established an automated testing pipeline to verify core business flows (Login, Booking, Payment). Finalized the **User Manual** and **Backlog Status List** to ensure documentation completeness for project handover.
 
+### 4. SPRINT 4
+**Sprint Goal:**
+Achieve zero-critical-bug status with full regression verification across all system modules. The primary objective is to resolve all known bugs from previous sprints, verify the complete system through comprehensive regression testing, and deliver a polished, demonstrable final product ready for the CW2 demonstration.
+
+**Initial System Design:**
+Maintained the existing architecture with no structural changes. Focused on bug fixes in the discount calculation, revenue statistics, and booking concurrency modules. Enhanced accessibility compliance (WCAG 2.1 AA) and verified Docker containerized deployment. The CI/CD pipeline was refined to include automated regression test execution on every push to main.
+
+**Development and Collaboration Strategy:**
+All team members concentrated on their respective domains for final polish. The QA lead executed a full 27-case regression suite covering all core user flows, accessibility, responsive design, Docker deployment, and CI/CD verification. Documentation was audited for completeness and consistency across all wiki pages.
+
+
 ---
 
 ## Task Allocation
@@ -37,22 +48,27 @@ Shifted focus to "Quality Assurance and Stability." Established an automated tes
 **Zhong (Scrum Master):**
 * **SP1/2:** Organized meetings, maintained Kanban board, and ensured DoD compliance.
 * **SP3:** Established the **GitHub Actions CI/CD pipeline**, monitored automated test results, and managed the final sprint milestone.
+* **SP4:** Orchestrated final integration, managed the release branch, and coordinated the CW2 demonstration rehearsal.
 
 **Ma (Frontend Development):**
 * **SP1/2:** Constructed responsive UI, implemented map points (F18), and handled API integration for MVP2.
 * **SP3:** Refined all UI components, implemented the **Feedback System (F13-15)** and **Revenue Charts (F21)**, and optimized global accessibility (F25).
+* **SP4:** Polished responsive layout for mobile/tablet breakpoints, completed WCAG 2.1 AA accessibility audit fixes, and verified cross-browser compatibility.
 
 **Wang (Backend Development):**
 * **SP1/2:** Set up Spring Boot, designed the database, and implemented status sync (F10) and booking extensions (F11).
 * **SP3:** Fixed security bugs (Password Hashing), developed **Discount Logic (F22)**, **Concurrency Control (F23)**, and finalized the feedback backend.
+* **SP4:** Resolved discount calculation edge cases, fixed revenue statistics aggregation bugs, verified Docker Compose deployment, and confirmed all P1/P2 bug fixes.
 
 **Yang (Software Testing / QA - Core Role):**
 * **SP1/2:** Wrote manual test cases, performed incremental testing, and security verification.
 * **SP3:** **Lead Automation Engineer**. Configured the automated test environment, developed regression scripts, and generated the final test report.
+* **SP4:** **Lead QA**. Executed full 27-case regression suite (27/27 passed), conducted accessibility audit, verified Docker and CI/CD test pipelines, and finalized the Test Report and Test Cases documentation.
 
 **Zheng (Documentation Lead):**
 * **SP1/2:** Maintained requirements, organized task lists, and updated sprint progress on the Wiki.
 * **SP3:** Authored the **User Manual**, finalized the **Requirements Traceability Matrix (V3)**, and verified the completion of all Backlog items.
+* **SP4:** Finalized the **User Manual** with troubleshooting section, audited all wiki pages for completeness and consistency, and prepared the final Backlog Status checklist for CW2 submission.
 
 ---
 
@@ -66,6 +82,9 @@ Core logic for the Interactive Map and Admin Revenue Dashboards is functional. F
 
 **Sprint 3 Outcomes:**
 Full functional closure achieved (F13-F25). Security and concurrency issues resolved. **CI/CD pipeline operational** with automated regression tests passing. User Manual and final Backlog status report completed.
+
+**Sprint 4 Outcomes:**
+All 12 bugs resolved (100% fix rate). Full regression suite passed (27/27 cases). WCAG 2.1 AA accessibility compliance achieved. Docker containerized deployment verified. CI/CD pipeline stable with automated regression on every push. User Manual finalized with troubleshooting guide. All wiki documentation audited and complete. System ready for CW2 final demonstration.
 
 ---
 
