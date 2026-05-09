@@ -5,6 +5,7 @@
 - [Requirements Report](Requirements-Report)
 - [Design Report](Design-Report)
 - [Test Report](Test-Report)
+- [Test Cases](Test-Cases)
 
 ## Project Management
 - [Project Basic Information](Project-Basic-Information)
