@@ -77,32 +77,32 @@
 ### 9. Sprint 3 Planning Meeting
 * **Date**: 2026-04-15
 * **Attendance**: All members present
-* [cite_start]**Agenda [cite: 3, 6, 29]**:
-    * [cite_start]**Closure Goals**: Resolve legacy bugs from SP1/2 and complete remaining features (F13-F25) [cite: 3, 12-20].
-    * [cite_start]**Automation Strategy**: Designated Yang as the core lead for building the GitHub Actions CI/CD pipeline [cite: 53-55].
-    * [cite_start]**Priority**: Prioritized Bug fixes over new features to ensure a stable final demonstration[cite: 6].
+* **Agenda**:
+    * **Closure Goals**: Resolve legacy bugs from SP1/2 and complete remaining features (F13-F25) .
+    * **Automation Strategy**: Designated Yang as the core lead for building the GitHub Actions CI/CD pipeline .
+    * **Priority**: Prioritized Bug fixes over new features to ensure a stable final demonstration.
 
 ### 10. Progress Sync 01 (Sprint 3)
 * **Date**: 2026-04-22 (Based on Commit: f13/f14/Register Fix)
 * **Attendance**: All members present
-* [cite_start]**Updates [cite: 13-15, 131-137]**:
+* **Updates**:
     * **Feature Development**: Initial implementation of the Feedback system (F13) and priority-based issue handling (F14) completed [from commits].
-    * [cite_start]**Bug Fixes**: Fixed registration logic allowing multiple accounts per phone number[cite: 135].
-    * [cite_start]**Challenge**: Identified responsiveness issues in the navigation bar when adjusting font sizes/contrast[cite: 118, 132].
+    * **Bug Fixes**: Fixed registration logic allowing multiple accounts per phone number.
+    * **Challenge**: Identified responsiveness issues in the navigation bar when adjusting font sizes/contrast.
 
 ### 11. Progress Sync 02 (Sprint 3)
 * **Date**: 2026-04-29 (Based on Commit: f22 Discount/Analytics UI)
 * **Attendance**: All members present
-* [cite_start]**Updates [cite: 16-17, 136-139, 56-58]**:
-    * [cite_start]**Development**: Completed the Discount logic (F22) for students/seniors and fixed the Weekly Revenue SQL hard-coding bug[cite: 113, 139].
-    * [cite_start]**QA**: Yang completed the automated test scripts for core interfaces (Login, Booking, Payment) [cite: 56-57].
-    * [cite_start]**Documentation**: Zheng initiated the first draft of the User Manual and final Backlog Status list[cite: 63].
+* **Updates**:
+    * **Development**: Completed the Discount logic (F22) for students/seniors and fixed the Weekly Revenue SQL hard-coding bug.
+    * **QA**: Yang completed the automated test scripts for core interfaces (Login, Booking, Payment) .
+    * **Documentation**: Zheng initiated the first draft of the User Manual and final Backlog Status list.
 
 ### 12. Sprint 3 Review & Final Integration
 * **Date**: 2026-05-09 (Current Project Status)
 * **Attendance**: All members present
-* [cite_start]**Outcomes [cite: 101, 108-116, 126-130]**:
-    * [cite_start]**Acceptance**: Full business loop (Booking -> Payment -> End -> Statistics) verified via automation [cite: 111-114]. [cite_start]Overall case pass rate: 65%.
-    * [cite_start]**Legacy Issues**: Acknowledged unresolved issues with F18 (Real Map Markers) and F7 (Email Notifications) due to environment constraints[cite: 126, 128].
-    * [cite_start]**Documentation**: Zheng verified all deliverables, including RTM V3, the Test Report, and the User Manual [cite: 61-67].
+* **Outcomes**:
+    * **Acceptance**: Full business loop (Booking -> Payment -> End -> Statistics) verified via automation . Overall case pass rate: 65%.
+    * **Legacy Issues**: Acknowledged unresolved issues with F18 (Real Map Markers) and F7 (Email Notifications) due to environment constraints.
+    * **Documentation**: Zheng verified all deliverables, including RTM V3, the Test Report, and the User Manual .
     * **Next Step**: Prepare for the final Sprint 4 live demonstration.
