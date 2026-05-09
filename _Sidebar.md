@@ -8,8 +8,9 @@
 - [Test Cases](Test-Cases)
 
 ## Project Management
-- [Project Basic Information](Project-Basic-Information)
+- [Backlog Status](Backlog-Status)
 - [Sprint Management](Sprint-Management)
+- [Project Basic Information](Project-Basic-Information)
 - [Initial Design](Initial-Design)
 
 ## Records
