@@ -1,46 +1,56 @@
-# Scooter Rental Management System (Scooter Rental System - MVP3)
+# Scooter Rental Management System (Full Project Overview - MVP1 to MVP3)
 
 ## 🎯 Project Introduction
-This project is dedicated to developing an electric scooter rental management application tailored for city center scenarios. Following the successful foundation laid in Sprint 1 and Sprint 2, the **Sprint 3** phase focuses on "Full Functional Closure." This involves fixing legacy logic bugs, completing all remaining features (F13-F25), and implementing automated testing via GitHub Actions to ensure the system is stable and ready for the final Sprint 4 presentation.
+This project is dedicated to developing an electric scooter rental management application tailored for city center scenarios.
+* **Sprint 1**: Established core architecture and achieved the first business closed-loop (F01-F09).
+* **Sprint 2**: Optimized the booking lifecycle and introduced data visualization and UX enhancements (F10-F25 initial).
+* **Sprint 3**: Achieved "Full Functional Closure" by fixing legacy bugs, completing remaining features (F13-F25), and implementing automated testing via GitHub Actions.
 
 ---
 
-## ✅ Documentation Status Report
-*All project documents for the final functional phase have passed internal team acceptance and meet the delivery standards for Sprint 3.*
+## ✅ Cumulative Documentation Status Report
+*This table tracks the delivery status of all project artifacts across all three sprints.*
 
-**[User Manual]** - Wiki - Guide | ✅ Completed
-*Remarks: Comprehensive guide covering registration, booking, feedback, and admin charts.*
-
-**[Sprint 3 Requirements]** - Wiki - Sprint Plan | ✅ Completed
-*Remarks: Covers F13-F25 remaining features and bug fix criteria.*
-
-**[Backlog Status List]** - Wiki - Final Tracking | ✅ Completed
-*Remarks: Final status report for all features (F01-F25) and legacy bug resolution.*
-
-**[Requirements Traceability (V3)]** - Wiki - Detailed Tracking | ✅ Completed
-*Remarks: Updated mapping between final functions and backend/frontend implementations.*
-
-**[Automated Test Report]** - Wiki - Test Docs | ✅ Completed
-*Remarks: Results from GitHub Actions CI/CD and full system regression testing.*
-
-**[Meeting Minutes (SP3)]** - Wiki - Meeting Minutes | ✅ Completed
-*Remarks: Records of SP3 planning, stand-ups, and final integration syncs.*
+| Sprint | Document Name | Location | Status |
+| :--- | :--- | :--- | :--- |
+| **SP1** | **Sprint 1 Requirements & RTM** | Wiki - SP1 Archive | ✅ Delivered |
+| **SP1** | **Wiki Collaboration Standards** | `docs/` Directory | ✅ Delivered |
+| **SP1** | **Initial Meeting Minutes** | Wiki - Meeting Minutes | ✅ Delivered |
+| **SP2** | **Sprint 2 Functional Specs** | Wiki - SP2 Archive | ✅ Delivered |
+| **SP2** | **UX Design & Map Integration** | Wiki - Design Docs | ✅ Delivered |
+| **SP3** | **User Manual (Comprehensive)** | Wiki - Guide | ✅ Completed |
+| **SP3** | **Final Backlog Status List** | Wiki - Final Tracking | ✅ Completed |
+| **SP3** | **Automated Test Report (CI/CD)** | Wiki - Test Docs | ✅ Completed |
+| **SP3** | **Requirements Traceability (V3)** | Wiki - Detailed Tracking | ✅ Completed |
 
 ---
 
-## 👥 Team Roles
-* **Zhong (SM)**: Responsible for **GitHub Actions CI/CD pipeline setup**, monitoring automated test results, and maintaining the GitHub Kanban board.
-* **Zheng (Documentation Lead)**: Responsible for **full Wiki maintenance**, integrating final deliverables, and writing the **User Manual** and Backlog Status List.
-* **Wang (Backend Dev)**: Responsible for fixing legacy logic bugs (security/concurrency), implementing feedback systems (F13), discounts (F22), and multi-client support (F23).
-* **Ma (Frontend Dev)**: Responsible for final UI refinement, connecting all remaining APIs, implementing revenue charts (F21), and optimizing **Responsive/Accessibility (F24, F25)**.
-* **Yang (Test/QA - Core Role)**: Responsible for the **automated testing environment**, writing core API scripts, and performing the final full-scale regression testing for system stability.
+## 👥 Team Roles & Evolution
+* **Zhong (SM)**: From progress coordination (SP1/2) to **GitHub Actions CI/CD pipeline setup** and automated test monitoring (SP3).
+* **Zheng (Doc Lead)**: From Wiki structure setup (SP1) to full maintenance and writing the **User Manual** and Backlog Status (SP3).
+* **Wang (Backend)**: From Spring Boot setup (SP1) to complex logic fixes (F23 concurrency) and **Security Hardening** (SP3).
+* **Ma (Frontend)**: From UI skeleton (SP1) to **Responsive/Accessibility optimization** and Interactive Data Visualization (SP3).
+* **Yang (QA/Test)**: From manual test cases (SP1/2) to the **Automated Testing Environment** and full-scale regression (SP3 Core Role).
 
 ---
 
-## 🚀 Sprint 4 Final Goals
-The following objectives are set for the final delivery phase (Sprint 4):
+## 🚀 Evolution of Core Goals
 
-1. **Final System Polishing**: Ensure zero critical bugs remain and the user experience is smooth across all devices.
-2. **Live Demonstration Readiness**: Prepare the integrated system for a flawless end-to-end business loop demonstration.
-3. **Performance Verification**: Confirm that the system handles concurrent bookings and high-priority feedback as expected under load.
-4. **Project Handover**: Finalize all code documentation and deployment scripts for the permanent delivery standard.
+### [Sprint 1: The Foundation]
+1. **MVP1 Core**: Registration, Booking, and Payment (F01-F06).
+2. **Infrastructure**: Spring Boot environment and Database schema design.
+3. **Basic Admin**: Initial revenue statistics and user management.
+
+### [Sprint 2: Expansion & UX]
+1. **Booking Optimization**: Status updates (F10) and extensions (F11).
+2. **UX Features**: Saved cards (F02), map markers (F18), and notifications (F07).
+3. **Compliance**: Responsive layout (F24) and accessibility (F25) initial phase.
+
+### [Sprint 3: Full Closure & Automation]
+1. **Feature Completion**: Feedback system (F13-15), Discounts (F22), and Concurrency (F23).
+2. **System Hardening**: Fixing security/logic bugs and refining UI responsiveness.
+3. **Quality Assurance**: Implementing GitHub Actions for automated regression testing.
+
+### [Sprint 4: Final Delivery (Upcoming)]
+1. **Final Polishing**: Zero-critical-bug system and flawless demonstration readiness.
+2. **Handover**: Final code documentation and deployment scripts.
