@@ -51,6 +51,6 @@ This project is dedicated to developing an electric scooter rental management ap
 2. **System Hardening**: Fixing security/logic bugs and refining UI responsiveness.
 3. **Quality Assurance**: Implementing GitHub Actions for automated regression testing.
 
-### [Sprint 4: Final Delivery (Upcoming)]
+### [Sprint 4: Final Delivery ]
 1. **Final Polishing**: Zero-critical-bug system and flawless demonstration readiness.
 2. **Handover**: Final code documentation and deployment scripts.
