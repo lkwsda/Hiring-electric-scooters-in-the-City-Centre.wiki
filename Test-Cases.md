@@ -52,6 +52,14 @@ This test covers the 7 core P1-level features defined in Sprint 1:
  2. **Edge Cases**: Boundary scenarios (invalid input, duplicate operations) all have reasonable validation, with no data corruption or system crashes; 
  3. **Bug Impact**: The 4 bugs found do not affect core functionality. Regular bugs have been fixed; minor bugs are planned for Sprint 2 optimization; 
  4. **Conclusion**: Sprint 1 developed features meet test acceptance criteria and are ready for Sprint 2 iteration.
+ ## Sprint 1 Defects 
+
+    1. No confirm password field on the registration page
+    2. Cannot cancel the input process after entering the bank card number
+    3. The same scooter can be rented repeatedly (no mutual exclusion)
+    4. Bank card number allows letters (no digit verification)
+    5. Admin can set invalid scooter status values
+    6. System cannot delete scooters or bookings
 
 # Sprint 2
 ## Test Scope
@@ -198,6 +206,19 @@ This test covers the 7 core P1-level features defined in Sprint 1:
 - Meets demonstration and delivery standards
 - **This Iteration — Test PASSED**
 
+## Sprint 2 Defects 
+
+  1. F2 Save card details function not implemented
+  2. Bank card number only checked for empty (no digit validation)
+  3. F3 30-minute auto-logout function not implemented
+  4. F12 Cancel booking front-end entry missing
+  5. F12 No confirmation pop-up when canceling booking
+  6. F18 Map with 5 scooter locations not implemented
+  7. Password verified in plain text (security risk)
+  8. Card information not securely stored
+  9. Admin proxy booking front-end does not call the API
+  10. Login/register pages still visible after user login
+
 # Sprint 3
 
 ## Test Scope
@@ -259,6 +280,27 @@ Sprint 4 focuses on final delivery readiness: regression verification of previou
 4. Verify Docker Compose one-command deployment
 5. Validate GitHub Actions CI/CD pipeline completes successfully
 6. Final accessibility and usability audit
+
+## Sprint 3 Defects 
+
+    1. F18 Real map component not rendered
+    2. Page does not refresh automatically after trip ends
+    3. F7 Simulated email not clearly marked as “simulated”
+    4. Admin proxy booking missing guest fields (unusable)
+    5. Password stored in plain text without encryption
+    6. Navigation bar layout crowded
+    7. Admin cannot set scooter status correctly
+    8. Discount not calculated automatically
+    9. Weekly revenue chart displayed incorrectly
+    10. Admin cannot set high-priority issues
+    11. Backend does not store credit card information
+    12. Users can extend already finished bookings
+    13. End trip does not update booking status to finished
+    14. No JWT/Token authentication (insecure session)
+    15. Inconsistent scooter data between frontend and backend
+    16. Registration does not save birthday or card info
+    17. High-priority queue display inconsistent
+    18. Add scooter function incomplete (only ID can be input)
 
 ### Sprint 4 Test Cases
 
@@ -326,3 +368,29 @@ All bugs from previous sprints have been resolved:
 
 ### Conclusion
 Sprint 4 final regression testing confirms all previously identified bugs are resolved. The complete system passes 27/27 verification cases including end-to-end flows, responsive design validation, accessibility audit, Docker deployment, and CI/CD pipeline checks. All 25 backlog items are functional and demonstrate correctly. The system is ready for final delivery and demonstration.
+
+### Sprint 4 Defects (12)
+
+1. F18 Map does not show 5 scooter locations
+
+2. F7 Simulated email not clearly labeled
+
+3. No unique check for phone number
+
+4. Discount not auto-calculated on payment page
+
+5. Bank card number displayed unencrypted
+
+6. Weekly revenue chart shows empty instead of 0
+
+7. Admin cannot set high priority for issues
+
+8. No JWT/Token; password checked in plain text
+
+9. Admin can rent scooters without restriction
+
+10. High-priority issue setting not responding
+
+11. Add scooter information incomplete
+
+12. Page bottom background color too dark (UI defect)
