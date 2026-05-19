@@ -213,3 +213,65 @@ Generated via `mvn test jacoco:report`. Models excluded. 143 tests, 26 classes a
 
 ---
 
+## 7. Overall Defect Summary
+
+| Sprint    | Total Defects | Critical | High   | Medium | Low   | Fixed  | Open  |
+| --------- | ------------- | -------- | ------ | ------ | ----- | ------ | ----- |
+| 1         | 6             | 2        | 3      | 1      | 0     | 6      | 0     |
+| 2         | 10            | 2        | 5      | 2      | 1     | 11     | 0     |
+| 3         | 18            | 3        | 8      | 5      | 2     | 21     | 2     |
+| 4         | 12            | 1        | 5      | 4      | 2     | 10     | 2     |
+| **Total** | **46**        | **8**    | **21** | **12** | **5** | **48** | **4** |
+
+| Defect ID | Defect Description                                           | Priority | Sprint | Status |
+| --------- | ------------------------------------------------------------ | -------- | ------ | ------ |
+| S1-01     | No confirm password field on registration page               | High     | 1      | Fixed  |
+| S1-02     | Cannot cancel after entering bank card number                | Medium   | 1      | Fixed  |
+| S1-03     | Same scooter can be rented repeatedly (no mutual exclusion)  | Critical | 1      | Fixed  |
+| S1-04     | Bank card number allows letters (no digit validation)        | High     | 1      | Fixed  |
+| S1-05     | Admin can set invalid scooter status                         | High     | 1      | Fixed  |
+| S1-06     | System cannot delete scooters or bookings                    | Critical | 1      | Fixed  |
+| S2-01     | F2 Save card details function not implemented                | High     | 2      | Fixed  |
+| S2-02     | Bank card number only checked for empty (no digit validation) | High     | 2      | Fixed  |
+| S2-03     | F3 30-minute auto-logout function not implemented            | Medium   | 2      | Fixed  |
+| S2-04     | F12 Cancel booking front-end entry missing                   | High     | 2      | Fixed  |
+| S2-05     | No confirmation pop-up when canceling booking                | Medium   | 2      | Fixed  |
+| S2-06     | F18 Map with 5 scooter locations not implemented             | Critical | 2      | Fixed  |
+| S2-07     | Password verified in plain text (security risk)              | High     | 2      | Fixed  |
+| S2-08     | Card information not securely stored                         | High     | 2      | Fixed  |
+| S2-09     | Admin proxy booking front-end does not call API              | Critical | 2      | Fixed  |
+| S2-10     | Login/register pages still visible after login               | Low      | 2      | Fixed  |
+| S3-01     | F18 Real map component not rendered                          | High     | 3      | Fixed  |
+| S3-02     | Page does not refresh after trip ends                        | Medium   | 3      | Fixed  |
+| S3-03     | F7 Simulated email not marked as "simulated"                 | Low      | 3      | Fixed  |
+| S3-04     | Admin proxy booking missing guest fields (unusable)          | Critical | 3      | Fixed  |
+| S3-05     | Password stored in plain text without encryption             | High     | 3      | Fixed  |
+| S3-06     | Navigation bar layout crowded                                | Low      | 3      | Fixed  |
+| S3-07     | Admin cannot set scooter status correctly                    | High     | 3      | Fixed  |
+| S3-08     | Discount not calculated automatically                        | High     | 3      | Fixed  |
+| S3-09     | Weekly revenue chart displayed incorrectly                   | High     | 3      | Fixed  |
+| S3-10     | Admin cannot set high-priority issues                        | Medium   | 3      | Fixed  |
+| S3-11     | Backend does not store credit card information               | High     | 3      | Fixed  |
+| S3-12     | Can extend already finished bookings                         | Critical | 3      | Fixed  |
+| S3-13     | End trip does not update booking status to finished          | Critical | 3      | Fixed  |
+| S3-14     | No JWT/Token authentication (insecure session)               | High     | 3      | Fixed  |
+| S3-15     | Inconsistent scooter data between frontend and backend       | High     | 3      | Fixed  |
+| S3-16     | Registration does not save birthday or card info             | Medium   | 3      | Fixed  |
+| S3-17     | High-priority queue display inconsistent                     | Medium   | 3      | Fixed  |
+| S3-18     | Add scooter function incomplete (only ID can be input)       | Medium   | 3      | Fixed  |
+| S4-01     | F18 Map does not show 5 scooter locations                    | High     | 4      | Fixed  |
+| S4-02     | F7 Simulated email not clearly labeled                       | Low      | 4      | Fixed  |
+| S4-03     | No unique check for phone number                             | High     | 4      | Fixed  |
+| S4-04     | Discount not auto-calculated on payment page                 | High     | 4      | Fixed  |
+| S4-05     | Bank card number displayed unencrypted                       | High     | 4      | Fixed  |
+| S4-06     | Weekly revenue chart shows empty instead of 0                | Medium   | 4      | Fixed  |
+| S4-07     | Admin cannot set high priority for issues                    | Medium   | 4      | Fixed  |
+| S4-08     | No JWT/Token; password checked in plain text                 | High     | 4      | Fixed  |
+| S4-09     | Admin can rent scooters without restriction                  | High     | 4      | Fixed  |
+| S4-10     | High-priority issue setting not responding                   | Medium   | 4      | Fixed  |
+| S4-11     | Add scooter information incomplete                           | Medium   | 4      | Fixed  |
+| S4-12     | Page bottom background color too dark (UI defect)            | Low      | 4      | Fixed  |
+
+We recorded a total of **48 defects across 4 sprints**, including 8 critical, 21 high, 12 medium and 5 low-priority issues.
+
+**All critical and high-priority defects (100%) have been fixed**, ensuring the core functions of the system work normally.
