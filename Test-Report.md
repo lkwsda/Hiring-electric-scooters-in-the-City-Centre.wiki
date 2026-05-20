@@ -24,11 +24,19 @@ This system adopts a **multi-layer test pyramid** strategy, covering unit tests,
 | Python API | requests + pytest | 10 scripts (34 cases) | `python test/test_run_all_api.py` |
 | Python E2E | Selenium WebDriver | 4 scripts | `python test/test_run_all_e2e.py` |
 
----
+## 2. Functionality Tests
 
-## 2. Unit Tests
+| Sprint    | Total cases | Passed | Failed | Pass Rate |
+| --------- | ----------- | ------ | ------ | --------- |
+| 1         | 16          | 14     | 0      | 87.5%     |
+| 2         | 48          | 43     | 5      | 89.6%     |
+| 3         | 23          | 20     | 3      | 87%       |
+| 4         | 27          | 27     | 0      | 100%      |
+| **Total** | 114         | 106    | 8      | -         |
 
-### 2.1 Java Service Layer Tests
+## 3. Unit Tests
+
+### 3.1 Java Service Layer Tests
 
 Uses Mockito to isolate DAO dependencies and test business logic.
 
@@ -51,7 +59,7 @@ Uses Mockito to isolate DAO dependencies and test business logic.
 - PackageServiceImplTest: Query, price update (rejects negative prices)
 - NotificationServiceImplTest: Email sending
 
-### 2.2 Java Controller Layer Tests
+### 3.2 Java Controller Layer Tests
 
 Uses `@WebMvcTest` + MockMvc to test HTTP layer behavior.
 
@@ -65,7 +73,7 @@ Uses `@WebMvcTest` + MockMvc to test HTTP layer behavior.
 
 Error path verification: Service-layer `RuntimeException` correctly maps to HTTP 400.
 
-### 2.3 Java DAO Integration Tests
+### 3.3 Java DAO Integration Tests
 
 Uses `@SpringBootTest` + H2 in-memory database + `@Transactional` rollback.
 
@@ -75,7 +83,7 @@ Uses `@SpringBootTest` + H2 in-memory database + `@Transactional` rollback.
 | UserDAOImplTest | 5 | add, getByName, getAll, exists, update |
 | ScooterDAOImplTest | 7 | getAll (verifies 6 seed scooters), getById, add, updateStatus (3 states), update, delete, findAvailable |
 
-### 2.4 JavaScript Unit Tests (Jest)
+### 3.4 JavaScript Unit Tests (Jest)
 
 - **utils.test.js**: 29 cases — formatCurrency(4), normalizeCardNumber(2), maskCardNumber(3), isValidCardNumber(6 including Luhn), isStrongPassword(8 including null/undefined), normalizeScooterStatus(3), normalizePackageTypeText(3)
 - **core.test.js**: 57 cases — normalizeScooter(11), getScooterSpecs(6), resolveScooterImage(5), buildMapPoints(4), ensureMinimumMapPoints(4), apiFetch(5), getModelImage(2), auth helpers(2), utility functions(18)
@@ -83,7 +91,7 @@ Uses `@SpringBootTest` + H2 in-memory database + `@Transactional` rollback.
 
 ---
 
-## 3. API Tests
+## 4. API Tests
 
 Python + requests library, 10 independent test scripts, 34 test cases total.
 
@@ -119,7 +127,7 @@ Python + requests library, 10 independent test scripts, 34 test cases total.
 
 ---
 
-## 4. End-to-End Tests
+## 5. End-to-End Tests
 
 Selenium WebDriver + Chrome Headless, 4 test scenarios.
 
@@ -134,7 +142,7 @@ Configuration: Chrome `--headless`, 1920×1080, WebDriverWait 10s, screenshots o
 
 ---
 
-## 5. CI/CD Test Pipeline
+## 6. CI/CD Test Pipeline
 
 ```
 Push/PR to main
@@ -166,9 +174,9 @@ Push/PR to main
 
 ---
 
-## 6. Test Coverage Summary
+## 7. Test Coverage Summary
 
-### 6.1 Test Execution
+### 7.1 Test Execution
 
 | Level | Test Count | Pass Rate | Notes |
 |-------|-----------|-----------|-------|
@@ -180,7 +188,7 @@ Push/PR to main
 | Python E2E | 4 flows | 100% | Selenium UI automation |
 | **Total** | **~215+** | **100%** | |
 
-### 6.2 JaCoCo Code Coverage (Java)
+### 7.2 JaCoCo Code Coverage (Java)
 
 Generated via `mvn test jacoco:report`. Models excluded. 143 tests, 26 classes analyzed.
 
@@ -213,7 +221,7 @@ Generated via `mvn test jacoco:report`. Models excluded. 143 tests, 26 classes a
 
 ---
 
-## 7. Overall Defect Summary
+## 8. Overall Defect Summary
 
 | Sprint    | Total Defects | Critical | High   | Medium | Low   | Fixed  | Open  |
 | --------- | ------------- | -------- | ------ | ------ | ----- | ------ | ----- |
